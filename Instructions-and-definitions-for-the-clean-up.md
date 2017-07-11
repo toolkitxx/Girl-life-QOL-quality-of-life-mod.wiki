@@ -8,7 +8,7 @@ Taking advantage of this we define 3 different sets of locations:
 *    physical locations (places, streets, buildings, rooms)
 
 A phys. location has actually very few elements: A Name, a picture, a description of itself, a description of interact-able objects or persons and a list of related actions (movement between locations or interaction with objects/persons in the location). Since html can be used some rules are applied to its usage as well. HTML may only be used for formatting reasons and never includes calls to actual code. The ONLY exception is for tips/help messages.
-Note: When i am done with the worst of the clean-up each phys.location will consist of exactly 6 sections (template already inside the qsp call 'loc_template'):
+Note: When i am done with the worst of the clean-up each phys.location will consist of exactly 6 sections (template already inside the qsp called 'loc_template'):
 
     - Preamble (general variables and commands that need to be set here and cant be part of a outside module due to qsp structure like clear screen commands, location variables etc)
     - Name
