@@ -20,9 +20,11 @@
 
 * To see the finished quest, download the program "QSP" and open the desired file (or files associate "GAM" with QSP, to then be able to open GAM-files by double-clicking).
 
+# **Instruction how to install QGen.exe**
+1. Extract contents of the zip qgen400b1.zip
+2. Open qgen.exe an the program will open, no install needed
 
-
-# **Instruction how to use the help index, an qgen400b1**
+# **Instruction how to enable an use the help index**
 
 1. Extract contents of the zip qgen400b1.zip
 2. Open qgen.exe go to the tool button, and navigate to paths
