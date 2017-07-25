@@ -42,13 +42,13 @@ Below you can see the location template as it can be found in the current qsp. M
     gs 'MOD_default_activities','wait'
     !Actions end
 
- The preamble lets you add most flag/tags that are needed to make your place work properly with standard commands and functions. There are 2 basic informations that are almost essential to provide:
+ The preamble lets you add mosts flag/tags that are needed to make your place work properly with standard commands and functions. There are 2 basic informations that are almost essential to provide:
 
 - public or private
 - indoors or outdoors
 
 Both options are currently used as a string in the variable $location_type at the very beginning of each location.
-Combine them like this:
+Combined they look like this:
     $location_type = 'public_indoors'
 
 This implementation will be changed slightly as the clean-up moves on and will then use simple flags for each sub-type - that's 2 flags. It will change the usage of $location_type to define what the place actually is to take advantage of the modular commands and functions to fill a place and make it work.
@@ -84,4 +84,4 @@ or
 
 The extra work is now done by the module and not the person that wants a special implementation of wait for specific things. Modules generally will have a coder taking care of it to free writers and event creators from dealing with too much code. The 'bench' change will now be available for any future work as a standard activity.
 
-By having a unique identifier what kind of location we are dealing with the modules can prevent user mistakes in the code by calling the wrong parameter for example. The base versions of those activities will check themselves what kind of location we are dealing with and sends the proper version back to where it was called from. This ensures exact same behaviours across the game for same activities!
+**By having a unique identifier what kind of location we are dealing with the modules can prevent user mistakes in the code by calling the wrong parameter for example. The base versions of those activities will check themselves what kind of location we are dealing with and sends the proper version back to where it was called from. This ensures exact same behaviours across the game for same activities!**
