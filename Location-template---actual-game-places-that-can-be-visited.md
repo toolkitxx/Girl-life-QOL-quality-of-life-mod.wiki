@@ -82,7 +82,9 @@ A standard wait code looks like this:
 Waiting on a bench only adds a single line of code - an extra picture before asking for the users input. This can be controlled via the extra parameter - lets call it 'bench' for our example. The actual calls for both look like this:
 
     gs 'MOD_standard_activities','wait'
+
 or
+
     gs 'MOD_standard_activities','Wait', 'bench'
 
 The extra work is now done by the module and not the person that wants a special implementation of wait for specific things. Modules generally will have a coder taking care of it to free writers and event creators from dealing with too much code. The 'bench' change will now be available for any future work as a standard activity.
