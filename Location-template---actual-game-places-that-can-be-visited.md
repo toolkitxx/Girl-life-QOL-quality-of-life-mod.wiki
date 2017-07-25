@@ -66,7 +66,7 @@ Example:
 
 A standard wait code looks like this:
 
-   act 'Wait':
+    act 'Wait':
 		cla
 		waiting = input ("How long would you like to wait? (Not more than 120 minutes)")
 
