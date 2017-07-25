@@ -63,7 +63,9 @@ Example:
 Why this split? Simply to make the location_type behave very unique and enable it to utilize to be filled with standard activities without coding too much. Standard activities like waiting, taking a shower , putting on make-up, cooking food or eating a meal, using a desk or bed are currently moved and cleaned to be part of modules because in their core they all behave completely identically. Single code calls with a single extra parameter will allow the user to chose standard activities with adjusted behaviour or a single code call without any extra parameters will use the default activity.
 
 Example:
+
 A standard wait code looks like this:
+
    act 'Wait':
 		cla
 		waiting = input ("How long would you like to wait? (Not more than 120 minutes)")
