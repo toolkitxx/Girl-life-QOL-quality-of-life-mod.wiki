@@ -54,7 +54,8 @@ Combined they look like this:
 This implementation will be changed slightly as the clean-up moves on and will then use simple flags for each sub-type - that's 2 flags. It will change the usage of $location_type to define what the place actually is to take advantage of the modular commands and functions to fill a place and make it work.
 
 Example:
-    !2 possible values to be read from left to right - 0 for first option, 1 for second option
+
+    !! 2 possible values to be read from left to right - 0 for first option, 1 for second option
     loc_in_or_out = 0 &!This is now defined as a indoors location
     loc_public_or_private = 1 &!This location is now defined as an indoors location
     $Location_type = 'bathroom'
