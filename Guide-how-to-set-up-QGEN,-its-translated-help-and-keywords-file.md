@@ -1,5 +1,5 @@
 ### **This is an english version of QGen. It includes a custom translated help file in english as well as a custom translated xml-keywords file**
-[QGEN400b1 Download link](https://github.com/toolkitxx/Girl-life-QOL-quality-of-life-mod/raw/master/qgen400b1.zip)
+[QGEN400b1 Download link](https://github.com/toolkitxx/Girl-life-QOL-quality-of-life-mod/blob/master/qgen400b1.zip)
 
 
 # **Instruction how to install QGen.exe**
