@@ -29,8 +29,8 @@ npc_love is actually meant to be lust but for the purpose of this concept it doe
 **All kudos for that are going to user Drugas over at TFG who made this excellent part**
 
 What i have done in my test so far is simply taking advantage of those variables and changing their values as they are currently totally unused by the original code. So taking care of your brothers morning tent will add to npc_love.
-Moving his hand away while homework will add to his hornyness npc_horny.
+Moving his hand away while homework will add to his horniness npc_horny.
 
 Everytime he asks for relief you get a choice to say yes/no unless his npc_dom is very high and your own value for submissive is high.. If you say no he becomes even more horny = npc_horny[A34]+= 1 which is actually a function that is generalized. If you say yes he adores you for doing it for you and his npc_love will rise and his npc_horny will be lowered accordingly. That makes that NPC immediately behave much more like a living being as yourself. Your arousal drops when you have intercourse - same thing happens now to an NPC.
 
-P.S. For me relationship never had a deeper meaning than the difference between a person being unknown, an aquaintence, a friend , BFF or lover/husband. Which is why i also treat it as such now. It will be capped depending on the actual npc_love value for you and will only control your general relationship towards them as a fiend, family member, aquaintance and so on but wont be updated beyond certain threshold. So a family member will always be one but friedns might change their relation towards you for better or worse.
+P.S. For me relationship never had a deeper meaning than the difference between a person being unknown, an acquaintance, a friend , BFF or lover/husband. Which is why i also treat it as such now. It will be capped depending on the actual npc_love value for you and will only control your general relationship towards them as a friend, family member, acquaintance and so on but wont be updated beyond certain threshold. So a family member will always be one but friends might change their relation towards you for better or worse.
