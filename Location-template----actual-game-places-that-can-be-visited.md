@@ -57,7 +57,7 @@ Example:
 
     !! 2 possible values to be read from left to right - 0 for first option, 1 for second option
     loc_in_or_out = 0 &!This is now defined as a indoors location
-    loc_public_or_private = 1 &!This location is now defined as an indoors location
+    loc_public_or_private = 1 &!This location is now defined as an private location
     $Location_type = 'bathroom'
 
 Why this split? Simply to make the location_type behave very unique and enable it to utilize to be filled with standard activities without coding too much. Standard activities like waiting, taking a shower , putting on make-up, cooking food or eating a meal, using a desk or bed are currently moved and cleaned to be part of modules because in their core they all behave completely identically. Single code calls with a single extra parameter will allow the user to chose standard activities with adjusted behaviour or a single code call without any extra parameters will use the default activity.
