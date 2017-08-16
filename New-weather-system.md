@@ -3,7 +3,7 @@ The longer i stared at the code for the weather the more obvious it became for m
 My main reason for dealing with it in the first place was some serious annoyance for many users not being able to get quest/events to progress without using the cheat menu - **that should not be needed for 'normal' gameplay.** If anyone is interested in the math for a popular example:
 _To sunbath it has to be minimum 15°C and clear. Currently there are the month May - September where that number can be rolled in the randomizer. Most of them where using a number span of 15. That means you had a 1:15 chance to hit the right temperature but that would still leave the sky which would be a coinflip. Thats effectively a 1:7 chance per day to get what is needed. Playing statistical devil you would have 1 day per week in those months where you could sunbath in other words._
 
-My 'lets call it more often' in one updat was against my own rules and a quick shot to get some actual user feedback if that would change things. 
+My 'lets call it more often' in one update was against my own rules and a quick shot to get some actual user feedback if that would change things. 
 
 **To make weather act more natural and also a bit more predictable i am going to make a change towards 2 things based on these Saint Petersburg figures:**
 
